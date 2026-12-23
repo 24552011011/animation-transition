@@ -37,4 +37,4 @@ Proyek latihan mata kuliah **Pemrograman Mobile 2** mengenai implementasi animas
 ### 5. Interactive Animation
 | Interactive Animation |
 | :---: |
-| ![Interactive](screenshots/5_interactive.jpg) |
+| ![Interactive](screenshots/5_interactive_1.jpg) |
