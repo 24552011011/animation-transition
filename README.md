@@ -2,9 +2,9 @@
 
 Proyek latihan mata kuliah **Pemrograman Mobile 2** mengenai implementasi animasi dan transisi halaman di Flutter.
 
-- **Nama:** [Isi Nama Lengkap]
+- **Nama:** Mochammad Daffa Khairi Dhiaulhaq
 - **NIM:** 24552011011
-- **Kelas:** [Isi Kelas]
+- **Kelas:** TIF RM 24 A
 
 ## Materi yang Diimplementasikan
 1. **Implicit Animation** (`AnimatedContainer`)
